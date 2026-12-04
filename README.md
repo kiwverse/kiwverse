@@ -20,7 +20,7 @@ I'm a Computer Science student who enjoys building useful applications and explo
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs&perline=7,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs,figma&perline=7" />
 </p>
 
 ## 📌 Featured Project
