@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey, I'm Rizky Adilal 👋
 
-<!--
-**kiwverse/kiwverse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Frontend+Developer;Building+Useful+Things;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Frontend+Developer;Building+Useful+Things;Always+Learning+Something+New)" alt="Typing SVG" /> \</p>
 
-Here are some ideas to get you started:
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:2563EB&height=120&section=header](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,100:2563EB\&height=120\&section=header)" width="100%" /> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I'm a Computer Science student who enjoys building useful applications and exploring new technologies.
+
+- Currently studying Computer Science
+- Currently working on personal project **UNIO**
+- Currently learning Web Development and Software Engineering
+- Interested in Frontend Development, UI/UX, and Technology
+
+## 🛠️ Tech Stack
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs&perline=7](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs\&perline=7)" /> \</p>
+
+## 📌 Featured Project
+
+### UNIO — Everything You Need. All in One Place.
+
+A privacy-first All-in-One Utility Platform that provides useful tools in one place.
+
+- 🌐 Website: [https://unio.my.id](https://unio.my.id)
+- 🔒 Privacy-first and local processing
+- 🚫 No Ads, No Payment
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kiwverse&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kiwverse\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kiwverse&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kiwverse\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=kiwverse&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=kiwverse\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+## 🐍 Contribution Snake
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/kiwverse/kiwverse/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/kiwverse/kiwverse/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" /> \</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:36BCF7&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:36BCF7\&height=100\&section=footer)" width="100%" /> \</p>
