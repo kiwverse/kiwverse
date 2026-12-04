@@ -5,7 +5,7 @@
 # Hey, I'm Rizky Adilal 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Engineering;Frontend+Developer;UI+Designer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Engineering;Frontend+Developer;UI+Designer;Game+Developer" alt="Typing SVG" />
 </p>
 
 ## 🚀 About Me
@@ -14,10 +14,8 @@ I'm a Computer Science student who enjoys building useful applications and explo
 
 - Currently studying Computer Science
 - Currently working on personal projects **UNIO**
-- Currently learning Web Development and Software Engineering
-- Interested in Frontend Development, UI/UX, and Technology
-- Open to collaboration on interesting projects
-- I believe in learning by building.
+- Currently learning Web Development, Software Engineering, and Game Development
+- Interested in Frontend Development, UI/UX, Game Development, Artificial Intelligence, and Technology
 
 ## 🛠️ Tech Stack
 
