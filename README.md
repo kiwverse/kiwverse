@@ -1,23 +1,22 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:2563EB&height=120&section=header" width="100%" />
 </p>
-
 # Hey, I'm Rizky Adilal 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Frontend+Developer;Building+Useful+Things;Always+Learning+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Engineering;Frontend+Developer;UI+Designer" alt="Typing SVG" />
 </p>
 
 ## 🚀 About Me
 
 I'm a Computer Science student who enjoys building useful applications and exploring new technologies.
 
-- 🎓 Currently studying Computer Science
-- 🔭 Currently working on **UNIO**
-- 🌱 Currently learning Web Development and Software Engineering
-- 💡 Interested in Frontend Development, UI/UX, and Technology
-- 🤝 Open to collaboration on interesting projects
-- ⚡ I believe in learning by building.
+- Currently studying Computer Science
+- Currently working on personal projects **UNIO**
+- Currently learning Web Development and Software Engineering
+- Interested in Frontend Development, UI/UX, and Technology
+- Open to collaboration on interesting projects
+- I believe in learning by building.
 
 ## 🛠️ Tech Stack
 
@@ -38,7 +37,6 @@ I'm a Computer Science student who enjoys building useful applications and explo
 A privacy-first All-in-One Utility Platform that brings useful tools together in one place.
 
 - 🌐 Website: [unio.my.id](https://unio.my.id)
-- 💻 Repository: [github.com/kiwverse/unio](https://github.com/kiwverse/unio)
 - 🔒 Privacy-first and local processing
 - 🚫 No Ads, No Payment
 - ⚡ Built for simplicity and productivity
