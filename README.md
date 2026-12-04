@@ -25,11 +25,12 @@ I'm a Computer Science student who enjoys building useful applications and explo
 
 ## 📌 Featured Project
 
-<p align="center">
-  <a href="https://unio.my.id">
-    <img src="https://img.shields.io/badge/UNIO-Everything%20You%20Need-2563EB?style=for-the-badge&logoColor=white" />
-  </a>
-</p>
+<svg width="190" height="64" viewBox="0 0 190 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="unio.">
+  <rect x="6" y="6" width="182" height="56" rx="6" fill="#171717"/>
+  <rect x="2" y="2" width="182" height="56" rx="6" fill="#FFFDF5" stroke="#171717" stroke-width="3"/>
+  <g transform="translate(18 10) scale(1.25)"><circle cx="16" cy="16" r="11" fill="#FFFFFF" stroke="#315BFF" stroke-width="4"/><path d="M16 5C22.0751 5 27 9.92487 27 16" fill="none" stroke="#FF6B9D" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="16" r="3.5" fill="#171717"/></g>
+  <text x="70" y="42" fill="#171717" font-family="Geist, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-1.4">unio<tspan fill="#315BFF">.</tspan></text>
+</svg>
 
 ### UNIO - Everything You Need. All in One Place.
 
