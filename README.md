@@ -33,7 +33,7 @@ I'm a Computer Science student who enjoys building useful applications and explo
   </a>
 </p>
 
-### UNIO — Everything You Need. All in One Place.
+### UNIO - Everything You Need. All in One Place.
 
 A privacy-first All-in-One Utility Platform that brings useful tools together in one place.
 
