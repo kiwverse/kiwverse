@@ -29,7 +29,7 @@ I'm a Computer Science student who enjoys building useful applications and explo
 
 <p align="center">
   <a href="https://unio.my.id">
-    <img src="https://img.shields.io/badge/UNIO-Everything%20You%20Need-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/UNIO-Everything%20You%20Need-2563EB?style=for-the-badge&logoColor=white" />
   </a>
 </p>
 
