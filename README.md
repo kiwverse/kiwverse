@@ -20,7 +20,7 @@ I'm a Computer Science student who enjoys building useful applications and explo
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,unity,cs&perline=7,figma" />
 </p>
 
 ## 📌 Featured Project
@@ -41,11 +41,6 @@ A privacy-first All-in-One Utility Platform that brings useful tools together in
 - ⚡ Built for simplicity and productivity
 
 ## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kiwverse&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiwverse&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiwverse&theme=tokyonight&hide_border=true" />
