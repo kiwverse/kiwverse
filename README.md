@@ -2,8 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:2563EB&height=120&section=header" width="100%" />
 </p>
 
-// # Hey, I'm Rizky Adilal 👋
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Software+Engineering;Frontend+Developer;UI+Designer;Game+Developer" alt="Typing SVG" />
 </p>
