@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Informatics+Student;Frontend+Developer;UI+Designer;Game+Developer" alt="Typing SVG" />
 </p>
 
-## 🚀 About Me
+## About Me
 
 I'm a Computer Science student who enjoys building useful applications and exploring new technologies.
 
@@ -15,13 +15,13 @@ I'm a Computer Science student who enjoys building useful applications and explo
 - Currently learning Web Development, UI Designer, and Game Development
 - Interested in Frontend Development, UI Designer, Game Development, Artificial Intelligence, and Technology
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,git,github,vscode,idea,unity,unrealengine,godot,cs,figma,laravel,mysql,python,kotlin,vite&perline=11" />
 </p>
 
-## 📌 Featured Project
+## Featured Project
 
 <p align="center">
   <a href="https://unio.my.id">
