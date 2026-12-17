@@ -46,7 +46,7 @@ A privacy-first All-in-One Utility Platform that brings useful tools together in
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiwverse&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiwversee&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🐍 Contribution Snake
