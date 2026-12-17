@@ -52,7 +52,7 @@ A privacy-first All-in-One Utility Platform that brings useful tools together in
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kiwverse/kiwverse/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/kiwversee/kiwversee/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </p>
 
 ## 🤝 Connect With Me
